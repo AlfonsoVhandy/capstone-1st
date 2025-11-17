@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Attorney Pascual & Associates - Scheduling</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1>Attorney Joshua F. Pascual & Associates</h1>
+      <p class="tag">Web-based Scheduling & Appointment Management</p>
+    </div>
+  </header>
+
+  <nav class="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <button class="nav-btn" data-target="#home">Home</button>
+      <button class="nav-btn" data-target="#schedule">Schedule</button>
+      <button class="nav-btn" data-target="#availability">Availability</button>
+      <button class="nav-btn" data-target="#bookings">My Bookings</button>
+      <button class="nav-btn" data-target="#contact">Contact</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero container" tabindex="-1">
+      <div class="hero-text">
+        <h2>Welcome</h2>
+        <p>This system lets you book appointments with Attorney Pascual and associates quickly and simply.</p>
+        <ul class="quick-actions">
+          <li><button id="quick-schedule" class="primary large">Book an appointment</button></li>
+          <li><button id="quick-availability" class="outline large">Check availability</button></li>
+        </ul>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <img src=" " />  
+      </div>
+    </section>
+
+    <section id="schedule" class="section container" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Schedule an Appointment</h2>
+
+      <form id="booking-form" class="card" autocomplete="off" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Juan Dela Cruz" required />
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Mobile / Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="09xx-xxx-xxxx" inputmode="tel" />
+        </div>
+
+        <div class="form-row">
+          <label for="service">Service needed</label>
+          <select id="service" name="service" required>
+            <option value="">-- choose a service --</option>
+            <option>Consultation</option>
+            <option>Legal Document Assistance</option>
+            <option>Case Evaluation</option>
+            <option>Power of Attorney / POA</option>
+          </select>
+        </div>
+
+        <div class="form-row split">
+          <div>
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div>
+            <label for="time">Preferred time</label>
+            <input id="time" name="time" type="time" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any important details..."></textarea>
+        </div>
+
+        <p id="form-error" class="form-error" role="alert" aria-live="assertive"></p>
+
+        <div class="form-actions">
+          <button type="submit" class="primary large">Book Appointment</button>
+          <button type="button" id="clear-form" class="outline large">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="availability" class="section container" aria-labelledby="availability-heading">
+      <h2 id="availability-heading">Attorney Availability</h2>
+
+      <p>Pick a date to see available time slots. Booked slots are disabled.</p>
+      <div class="availability-card card">
+        <label for="avail-date">Choose date</label>
+        <input id="avail-date" type="date" />
+        <div id="slots" class="slots" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="bookings" class="section container" aria-labelledby="bookings-heading">
+      <h2 id="bookings-heading">Your Bookings</h2>
+      <div id="booking-list" class="card bookings-list" aria-live="polite"></div>
+      <p class="muted">Bookings are stored locally in your browser (no server). You can delete bookings from the list.</p>
+    </section>
+
+    <section id="contact" class="section container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact & Office</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Office Address</strong><br>Room 3&4, Rillera Building, Dagohoy Street, Barangay Kagitingan, Baguio City 2600</p>
+          <p><strong>Phone</strong><br><a href="tel:+639123456789">422 2990</a></p>
+          <p><strong>Email</strong><br><a href="mailto:attypascualoffice@example.com">attypascualoffice@example.com</a></p>
+        </div>
+        <div>
+          <img src="img.src/IBP-1200x800.jpg" alt="Office exterior" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      © 2025 Attorney Joshua Fortunato Pascual & Associates
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
